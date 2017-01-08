@@ -1,4 +1,4 @@
-Welcome to the **bpmMeter** wiki!
+# bpmMeter
 
 ### Зачем это
 
