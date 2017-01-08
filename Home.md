@@ -10,7 +10,8 @@
     python.exe calcbitswav.py <music_file>
 music_file может быть любого формата из тех что принимает [ffmpeg](https://ffmpeg.org/), который используется скриптом при подготовке данных.
 
-дополнительные опции можно прочитать в [README](https://github.com/master-nemo/bpmMeter/blob/master/README.md) или получить через ` python.exe calcbitswav.py -h`
+дополнительные опции можно прочитать в [README](https://github.com/master-nemo/bpmMeter/blob/master/README.md) 
+или получить через `python.exe calcbitswav.py -h`
 
 ### Что получится
 
